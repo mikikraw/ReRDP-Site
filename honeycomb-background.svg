@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1200" viewBox="0 0 1600 1200" fill="none">
+  <defs>
+    <pattern id="cells" width="120" height="208" patternUnits="userSpaceOnUse">
+      <path d="m60 0 60 35v69l-60 35L0 104V35Zm-60 104 60 35v69m60-104-60 35" stroke="#e9bd67" stroke-width="1.5"/>
+    </pattern>
+    <radialGradient id="fade">
+      <stop stop-color="white" stop-opacity=".85"/>
+      <stop offset=".5" stop-color="white" stop-opacity=".55"/>
+      <stop offset="1" stop-color="white" stop-opacity="0"/>
+    </radialGradient>
+    <mask id="patch">
+      <ellipse cx="0" cy="0" rx="340" ry="260" fill="url(#fade)"/>
+    </mask>
+    <g id="cluster">
+      <g mask="url(#patch)">
+        <rect x="-360" y="-280" width="720" height="560" fill="url(#cells)"/>
+        <path d="m60 0 60 35v69l-60 35L0 104V35Z" fill="#e9bd67" fill-opacity=".08"/>
+        <path d="m-120 104 60 35v69l-60 35-60-35v-69Z" fill="#e9bd67" fill-opacity=".045"/>
+      </g>
+    </g>
+  </defs>
+  <!-- Uneven placement and scale avoid a wallpaper-like repeating grid. -->
+  <use href="#cluster" transform="translate(90 160) rotate(-17) scale(1.25)" opacity=".8"/>
+  <use href="#cluster" transform="translate(830 50) rotate(9) scale(.7)" opacity=".4"/>
+  <use href="#cluster" transform="translate(1480 300) rotate(24) scale(1.45)" opacity=".7"/>
+  <use href="#cluster" transform="translate(570 590) rotate(-31) scale(.85)" opacity=".32"/>
+  <use href="#cluster" transform="translate(1080 780) rotate(13) scale(1.1)" opacity=".5"/>
+  <use href="#cluster" transform="translate(90 1080) rotate(19) scale(.95)" opacity=".65"/>
+  <use href="#cluster" transform="translate(640 1200) rotate(-8) scale(1.5)" opacity=".45"/>
+  <use href="#cluster" transform="translate(1570 1190) rotate(-26) scale(.8)" opacity=".65"/>
+</svg>

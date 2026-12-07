@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ReRDP — Linux desktops, your way</title>
+  <meta name="description" content="Independent Linux desktops for your macro setup. MATE and Xfce sessions, automatic startup, and usage reports. Created by mikikraw.">
+  <meta name="theme-color" content="#141615">
+  <meta property="og:title" content="ReRDP — Linux desktops, your way">
+  <meta property="og:type" content="website">
+  <meta property="og:description" content="Independent Linux desktops for your macro setup. Free and open source.">
+  <link rel="icon" href="rerdp-logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&amp;family=DM+Sans:wght@400;500;600;700&amp;display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/refined.css">
+  <script src="js/site.js" defer></script>
+  <script src="js/stats.js" defer></script>
+</head>
+<body class="sw-body">
+  <a class="skip-link" href="#content">Skip to content</a>
+  <header class="sw-header sw-h-left sw-sticky sw-h-border">
+    <div class="sw-container sw-header-inner">
+      <a class="sw-logo" href="index.html" aria-label="ReRDP home">
+        <span class="sw-logo-text">ReRDP</span>
+      </a>
+      <nav class="sw-nav" aria-label="Main">
+        <ul><li><a href="index.html" class="is-active" aria-current="page">Home</a></li><li><a href="guide.html">Guide</a></li></ul>
+        <div class="sw-nav-cta"><a class="sw-btn sw-btn-primary sw-btn-sm" href="https://github.com/mikikraw/ReRDP">GitHub ↗</a></div>
+      </nav>
+      <div class="sw-header-actions">
+        <a class="sw-btn sw-btn-primary sw-btn-sm" href="https://github.com/mikikraw/ReRDP">GitHub ↗</a>
+        <button class="sw-burger" type="button" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+  <main id="content">
+    <section class="sw-section home-hero">
+      <div class="sw-container">
+        <div class="hero-copy">
+          <p class="sw-h sw-eyebrow">Linux desktops, your way</p>
+          <h1 class="sw-h">A desktop for<br>every session.</h1>
+          <p class="hero-description">ReRDP creates independent Linux desktops for your macro setup. Keep each session’s files, apps and account separate.</p>
+          <p class="byline">Created with ♥ by <a href="https://github.com/mikikraw">mikikraw</a></p>
+          <div class="sw-btns">
+            <a class="sw-btn sw-btn-primary" href="https://github.com/mikikraw/ReRDP/releases">Download ReRDP <span aria-hidden="true">↓</span></a>
+            <a class="sw-btn sw-btn-outline" href="guide.html">Installation guide <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+        <div class="rerdp-stats" aria-label="GitHub project statistics">
+          <div class="stats-grid">
+            <div class="stat"><strong id="downloads">Loading…</strong><span>Total downloads</span></div>
+            <div class="stat"><strong id="stars">Loading…</strong><span>GitHub stars</span></div>
+            <div class="stat"><strong id="forks">Loading…</strong><span>Forks</span></div>
+            <div class="stat"><strong id="version">Loading…</strong><span>Latest release</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="sw-section">
+      <div class="sw-container">
+        <p class="sw-h sw-eyebrow section-label">How it works</p>
+        <div class="steps-grid">
+          <article><span class="step-number">01</span><h2>Create a session</h2><p>ReRDP creates a separate Linux user with its own desktop and files.</p></article>
+          <article><span class="step-number">02</span><h2>Start your desktop</h2><p>Each session runs an independent desktop powered by TigerVNC.</p></article>
+          <article><span class="step-number">03</span><h2>Set up your macro</h2><p>Open the desktop, sign in through Cordial and configure a profile for that session.</p></article>
+        </div>
+      </div>
+    </section>
+    <section class="sw-section features-section">
+      <div class="sw-container">
+        <div class="section-intro"><p class="sw-h sw-eyebrow">Features</p><h2 class="sw-h sw-h2">Less setup.<br>More macroing.</h2></div>
+        <dl class="feature-list">
+          <div><dt>Your choice of desktop</dt><dd>Run MATE or Xfce inside each session, separate from your main desktop.</dd></div>
+          <div><dt>Automatic app startup</dt><dd>Launch Cordial and Revolution Macro when a session starts, with optional delays.</dd></div>
+          <div><dt>Discord usage reports</dt><dd>Send CPU, memory and session runtime reports to your Discord webhook.</dd></div>
+          <div><dt>An installer that handles dependencies</dt><dd>Follow the installer’s prompts instead of downloading each requirement yourself.</dd></div>
+          <div><dt>NVIDIA and AMD graphics</dt><dd>Choose the graphics device for each session in its settings.</dd></div>
+          <div><dt>Make it feel like yours</dt><dd>Choose from the built-in GUI themes. ReRDP is free and open source.</dd></div>
+        </dl>
+      </div>
+    </section>
+    <section class="sw-section compatibility">
+      <div class="sw-container">
+        <div><p class="sw-h sw-eyebrow">Supported Linux distributions</p><h2 class="sw-h sw-h2">At home on Linux.</h2></div>
+        <div>
+          <ul class="distro-list"><li>Fedora-based</li><li>Arch-based</li><li>Debian-based</li></ul>
+          <p class="small-note">ReRDP is primarily written in Python, but the installer currently supports these distribution families. Running it on unsupported distributions is not recommended.</p>
+        </div>
+      </div>
+    </section>
+    <section class="sw-section closing">
+      <div class="sw-container">
+        <img class="closing-logo" src="rerdp-logo.svg" alt="ReRDP's overlapping desktop windows" width="72" height="72" loading="lazy">
+        <div><p class="sw-h sw-eyebrow">Free &amp; open source</p><h2 class="sw-h sw-h2">Happy macroing ♥</h2><p>Created and developed by Revolution Macro senior moderator mikikraw.</p></div>
+        <a class="sw-btn sw-btn-primary" href="https://github.com/mikikraw/ReRDP/releases">Download ReRDP ↓</a>
+      </div>
+    </section>
+  </main>
+  <footer class="sw-footer">
+    <div class="sw-container">
+      <a class="sw-logo" href="index.html" aria-label="ReRDP home"><span class="sw-logo-text">ReRDP</span></a>
+      <p>Discord @mikikraw</p>
+      <nav class="sw-footer-links" aria-label="Footer"><a href="index.html">Home</a><a href="guide.html">Guide</a></nav>
+      <p class="sw-copy">© 2026 ReRDP Docs. All rights reserved.</p>
+    </div>
+  </footer>
+</body>
+</html>
