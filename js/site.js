@@ -1,6 +1,5 @@
-
 /* Ashlit Builder site script: menu, sticky header, animations, sliders, lightbox,
-   counters, GitHub statistics and the contact form. No dependencies. */
+   counters and the contact form. No dependencies; safe to load on every page. */
 (function () {
   'use strict';
   window.SW_READY = true;
