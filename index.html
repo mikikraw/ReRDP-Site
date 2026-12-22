@@ -3,96 +3,269 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>ReRDP — Linux desktops, your way</title>
-<meta name="description" content="Independent Linux desktops for your macro setup. Created by mikikraw.">
+<title>ReRDP | Separate Linux desktops for Roblox macro setups</title>
+<meta name="description" content="ReRDP runs extra Linux desktops in their own windows. Each session has its own user account, files, Cordial profile and optional FPS cap.">
 <link rel="canonical" href="https://mikikraw.github.io/ReRDP-Site/">
-<meta property="og:title" content="ReRDP — Linux desktops, your way">
-<meta property="og:description" content="Independent Linux desktops for your macro setup. Created by mikikraw.">
+<meta property="og:title" content="ReRDP | Separate Linux desktops for Roblox macro setups">
+<meta property="og:description" content="Run extra Linux desktops in their own windows, each with its own account and Cordial profile.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://mikikraw.github.io/ReRDP-Site/">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#e9bd67">
-<link rel="icon" href="assets/rerdp-logo.svg">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&amp;family=DM+Sans:wght@400;500;600;700;800&amp;display=swap">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#111216">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&amp;family=IBM+Plex+Mono:wght@400;500&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap">
 <link rel="stylesheet" href="css/style.css">
-<script>document.documentElement.className+=' sw-js';setTimeout(function(){if(!window.SW_READY)document.documentElement.className+=' sw-noanim'},2500)</script>
 </head>
-<body class="sw-body">
-<header class="sw-header x-header sw-h-left sw-sticky sw-h-border sw-on-dark"><div class="sw-container sw-header-inner"><a class="sw-logo" href="index.html" aria-label="Home"><img class="sw-logo-img" src="assets/rerdp-logo.svg" alt="ReRDP" width="128" height="128"></a><nav class="sw-nav" aria-label="Main"><ul><li><a class="is-active" href="index.html" aria-current="page">Home</a></li><li><a class="" href="guide.html">Guide</a></li></ul><div class="sw-nav-cta"><a class="sw-btn sw-btn-primary sw-btn-sm" href="https://github.com/mikikraw/ReRDP"><span>GitHub</span></a></div></nav><div class="sw-header-actions"><a class="sw-btn sw-btn-primary sw-btn-sm" href="https://github.com/mikikraw/ReRDP"><span>GitHub</span></a><button class="sw-burger" type="button" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button></div></div></header><main class="sw-main"><section class="sw-section x-homehero sw-bg-none sw-first" id="homehero"><div class="sw-container sw-w-normal"><div class="sw-row x-herointro sw-gap-lg sw-va-start"><div class="sw-col x-herocopy"><div class="sw-el sw-e-heading x-heroeyebrow"><p class="sw-h sw-eyebrow">LINUX RDP CLIENT</p></div><div class="sw-el sw-e-heading x-herotitle"><h1 class="sw-h sw-h1">A desktop for<br>every session.</h1></div><div class="sw-el sw-e-heading x-herodescription"><p class="sw-h sw-lead">ReRDP creates independent Linux desktops for your macro setup. Keep each session’s files, apps and account separate.</p></div><div class="sw-el sw-e-text x-herobyline"><div class="sw-rich"><p>Created with ♥ by <a href="https://github.com/mikikraw">mikikraw</a></p></div></div><div class="sw-el sw-e-button x-herobuttons"><div class="sw-btns sw-btns-lg"><a class="sw-btn sw-btn-primary" href="https://github.com/mikikraw/ReRDP/releases"><span>Download ReRDP ↓</span></a><a class="sw-btn sw-btn-outline" href="guide.html"><span>Installation guide ↗</span></a></div></div></div></div><div class="sw-row x-statsrow sw-gap-lg sw-va-start"><div class="sw-col x-statscolumn"><div class="sw-el sw-e-html x-livestatistics">
-<style>
-body{color:#f0efe7;font-family:"DM Sans",sans-serif}
-.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
-.stat{padding:18px 0;border-top:1px solid #ffffff20}
-.stat strong{display:block;font-size:26px;margin-bottom:8px;overflow-wrap:anywhere}
-.stat span{color:#b0b4aa;font-size:13px}
-@media(max-width:600px){.stats-grid{grid-template-columns:repeat(2,1fr)}}
-</style>
-<div class="rerdp-stats" aria-label="GitHub project statistics">
-          <div class="stats-grid">
-            <div class="stat"><strong id="downloads">Loading…</strong><span>Total downloads</span></div>
-            <div class="stat"><strong id="stars">Loading…</strong><span>GitHub stars</span></div>
-            <div class="stat"><strong id="forks">Loading…</strong><span>Forks</span></div>
-            <div class="stat"><strong id="version">Loading…</strong><span>Latest release</span></div>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="index.html"><img src="assets/rerdp-logo.svg" alt="" width="32" height="32"><span>ReRDP</span></a>
+    <nav class="nav" aria-label="Main">
+      <a href="index.html" aria-current="page">Home</a>
+      <a href="guide.html">Guide</a>
+      <a href="#faq">FAQ</a>
+      <a class="nav-github" href="https://github.com/mikikraw/ReRDP">GitHub</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="eyebrow">Linux desktop sessions for Roblox macro setups</p>
+        <h1>Separate desktops.<br><span>One computer.</span></h1>
+        <p class="lead">ReRDP opens extra Linux desktops in their own windows. Each session has its own user account, home folder and Cordial profile, so your Roblox accounts stay apart while you run your macros.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="https://github.com/mikikraw/ReRDP/releases/download/V1.2/ReRDP-Release-1.2.0.tar.gz">Download 1.2.0</a>
+          <a class="btn" href="guide.html">Install guide</a>
+        </div>
+        <p class="fineprint">Free to use. Source code on GitHub. Not a virtual machine.</p>
+      </div>
+
+      <div class="hero-art" aria-hidden="true">
+        <div class="session-window win-one">
+          <div class="win-bar"><span class="win-dots"><i></i><i></i><i></i></span>Session 1</div>
+          <div class="win-desktop">
+            <div class="win-top"><span>Applications</span><span>MATE</span></div>
+            <div class="win-label">rerdp1</div>
+            <div class="win-sub">Cordial and Revolution Macro ready</div>
           </div>
-        </div><script>/* Public GitHub numbers only; no tokens, analytics or invented fallback counts. */
-(async function () {
-  const base = "https://api.github.com/repos/mikikraw/ReRDP";
-  const set = (id, value) => {
-    const element = document.getElementById(id);
-    if (element) element.textContent = value;
-  };
-  const request = async (url) => {
-    const response = await fetch(url, { signal: AbortSignal.timeout(12000) });
-    if (!response.ok) throw new Error(`GitHub returned ${response.status}`);
-    return response.json();
-  };
-  // Keep the existing cached counter service to avoid GitHub's per-visitor limits.
-  try {
-    const data = await request("https://rerdprerdp-stats.krawiecmiki.workers.dev/stats");
-    if (!["downloads", "stars", "forks"].every(key => Number.isFinite(data[key]) && data[key] >= 0)
-        || typeof data.version !== "string") throw new Error("Invalid statistics");
-    for (const key of ["downloads", "stars", "forks", "version"]) {
-      set(key, typeof data[key] === "number" ? data[key].toLocaleString() : data[key]);
-    }
-    return;
-  } catch {
-    // The public repository API is a fallback if the cached service is down.
-  }
-  await Promise.allSettled([
-    (async () => {
-      try {
-        const repo = await request(base);
-        set("stars", repo.stargazers_count.toLocaleString());
-        set("forks", repo.forks_count.toLocaleString());
-      } catch {
-        set("stars", "Unavailable");
-        set("forks", "Unavailable");
-      }
-    })(),
-    (async () => {
-      try {
-        let total = 0, latest = null;
-        // Include older releases rather than silently truncating at 100.
-        for (let page = 1; ; page++) {
-          const releases = await request(`${base}/releases?per_page=100&page=${page}`);
-          for (const release of releases) {
-            if (release.draft) continue;
-            if (!latest) latest = release.tag_name;
-            for (const asset of release.assets || []) total += asset.download_count;
-          }
-          if (releases.length < 100) break;
-        }
-        set("downloads", total.toLocaleString());
-        set("version", latest || "No releases");
-      } catch {
-        set("downloads", "Unavailable");
-        set("version", "Unavailable");
-      }
-    })()
-  ]);
-})();
-</script></div></div></div></div></section><section class="sw-section x-howsteps sw-bg-none" id="howsteps"><div class="sw-container sw-w-normal"><div class="sw-row x-stepsheading sw-gap-lg sw-va-start"><div class="sw-col x-stepsheadingcolumn"><div class="sw-el sw-e-heading x-stepslabel"><p class="sw-h sw-eyebrow">How it works</p></div></div></div><div class="sw-row x-stepscontent sw-gap-lg sw-va-start"><div class="sw-col x-stepcol1"><div class="sw-el sw-e-heading x-stepnumber1"><p class="sw-h sw-eyebrow">01</p></div><div class="sw-el sw-e-heading x-steptitle1"><h3 class="sw-h sw-h3">Create a session</h3></div><div class="sw-el sw-e-text x-stepbody1"><div class="sw-rich"><p>ReRDP creates a separate Linux user with its own desktop and files.</p></div></div></div><div class="sw-col x-stepcol2"><div class="sw-el sw-e-heading x-stepnumber2"><p class="sw-h sw-eyebrow">02</p></div><div class="sw-el sw-e-heading x-steptitle2"><h3 class="sw-h sw-h3">Start your desktop</h3></div><div class="sw-el sw-e-text x-stepbody2"><div class="sw-rich"><p>Each session runs an independent desktop powered by TigerVNC.</p></div></div></div><div class="sw-col x-stepcol3"><div class="sw-el sw-e-heading x-stepnumber3"><p class="sw-h sw-eyebrow">03</p></div><div class="sw-el sw-e-heading x-steptitle3"><h3 class="sw-h sw-h3">Set up your macro</h3></div><div class="sw-el sw-e-text x-stepbody3"><div class="sw-rich"><p>Open the desktop, sign in through Cordial and configure a profile for that session.</p></div></div></div></div></div></section><section class="sw-section x-homefeatures sw-bg-none" id="homefeatures"><div class="sw-container sw-w-normal"><div class="sw-row x-featureintro sw-gap-lg sw-va-start"><div class="sw-col x-featureintrocolumn"><div class="sw-el sw-e-heading x-featurelabel"><p class="sw-h sw-eyebrow">Features</p></div><div class="sw-el sw-e-heading x-featuretitle"><h2 class="sw-h sw-h2">Less setup.<br>More macroing.</h2></div></div></div><div class="sw-row x-feature1 sw-gap-lg sw-va-start"><div class="sw-col x-featuretitlecol1"><div class="sw-el sw-e-heading x-featureheading1"><h3 class="sw-h sw-h3">Your choice of desktop</h3></div></div><div class="sw-col x-featurebodycol1"><div class="sw-el sw-e-text x-featuretext1"><div class="sw-rich"><p>Run MATE or Xfce inside each session, separate from your main desktop.</p></div></div></div></div><div class="sw-row x-feature2 sw-gap-lg sw-va-start"><div class="sw-col x-featuretitlecol2"><div class="sw-el sw-e-heading x-featureheading2"><h3 class="sw-h sw-h3">Automatic app startup</h3></div></div><div class="sw-col x-featurebodycol2"><div class="sw-el sw-e-text x-featuretext2"><div class="sw-rich"><p>Launch Cordial and Revolution Macro when a session starts, with optional delays.</p></div></div></div></div><div class="sw-row x-feature3 sw-gap-lg sw-va-start"><div class="sw-col x-featuretitlecol3"><div class="sw-el sw-e-heading x-featureheading3"><h3 class="sw-h sw-h3">Discord usage reports</h3></div></div><div class="sw-col x-featurebodycol3"><div class="sw-el sw-e-text x-featuretext3"><div class="sw-rich"><p>Send CPU, memory and session runtime reports to your Discord webhook.</p></div></div></div></div><div class="sw-row x-feature4 sw-gap-lg sw-va-start"><div class="sw-col x-featuretitlecol4"><div class="sw-el sw-e-heading x-featureheading4"><h3 class="sw-h sw-h3">An installer that handles dependencies</h3></div></div><div class="sw-col x-featurebodycol4"><div class="sw-el sw-e-text x-featuretext4"><div class="sw-rich"><p>Follow the installer’s prompts instead of downloading each requirement yourself.</p></div></div></div></div><div class="sw-row x-feature5 sw-gap-lg sw-va-start"><div class="sw-col x-featuretitlecol5"><div class="sw-el sw-e-heading x-featureheading5"><h3 class="sw-h sw-h3">NVIDIA and AMD graphics</h3></div></div><div class="sw-col x-featurebodycol5"><div class="sw-el sw-e-text x-featuretext5"><div class="sw-rich"><p>Choose the graphics device for each session in its settings.</p></div></div></div></div><div class="sw-row x-feature6 sw-gap-lg sw-va-start"><div class="sw-col x-featuretitlecol6"><div class="sw-el sw-e-heading x-featureheading6"><h3 class="sw-h sw-h3">Make it feel like yours</h3></div></div><div class="sw-col x-featurebodycol6"><div class="sw-el sw-e-text x-featuretext6"><div class="sw-rich"><p>Choose from the built-in GUI themes. ReRDP is free and open source.</p></div></div></div></div></div></section><section class="sw-section x-homecompat sw-bg-none" id="homecompat"><div class="sw-container sw-w-normal"><div class="sw-row x-compatibilityrow sw-gap-lg sw-va-start"><div class="sw-col x-compatibilitytitle"><div class="sw-el sw-e-heading x-compatlabel"><p class="sw-h sw-eyebrow">Supported Linux distributions</p></div><div class="sw-el sw-e-heading x-compattitle"><h2 class="sw-h sw-h2">At home on Linux.</h2></div></div><div class="sw-col x-compatibilitybody"><div class="sw-el sw-e-text x-distrolist"><div class="sw-rich"><ul><li>Fedora-based</li><li>Arch-based</li><li>Debian-based</li></ul></div></div><div class="sw-el sw-e-text x-distronote"><div class="sw-rich"><p>ReRDP is primarily written in Python, but the installer currently supports these distribution families. Running it on unsupported distributions is not recommended.</p></div></div></div></div></div></section><section class="sw-section x-homeclosing sw-bg-none" id="homeclosing"><div class="sw-container sw-w-normal"><div class="sw-row x-closingrow sw-gap-lg sw-va-start"><div class="sw-col x-closingtext"><div class="sw-el sw-e-heading x-closinglabel"><p class="sw-h sw-eyebrow">Free &amp; open source</p></div><div class="sw-el sw-e-heading x-closingtitle"><h2 class="sw-h sw-h2">Happy macroing ♥</h2></div><div class="sw-el sw-e-text x-closingbyline"><div class="sw-rich"><p>Created and developed by Revolution Macro senior moderator mikikraw.</p></div></div></div><div class="sw-col x-closingbutton"><div class="sw-el sw-e-button x-downloadbutton"><div class="sw-btns sw-btns-lg"><a class="sw-btn sw-btn-primary" href="https://github.com/mikikraw/ReRDP/releases"><span>Download ReRDP ↓</span></a></div></div></div></div><div class="sw-row x-rkzs0zkvoc sw-gap-md sw-va-start"><div class="sw-col x-coctohjvoc"><div class="sw-el sw-e-divider x-e3l1f6mvoc"><hr class="sw-hr"></div></div></div><div class="sw-row x-rvdc3ony9j sw-gap-md sw-va-start"><div class="sw-col x-cj63pc9y9j"><div class="sw-el sw-e-image x-es9o2745pv"><figure class="sw-figure"><a class="sw-img-link" href="https://patreon.com/mikikraw"><img class="sw-img" src="assets/rdpclientforlinux-preview.webp" alt="" width="1200" height="630" loading="lazy" decoding="async"></a><figcaption>You can support me by donating on my Patreon.</figcaption></figure></div></div></div></div></section></main><footer class="sw-footer sw-footer-simple x-footer sw-f-#141615"><div class="sw-container"><p class="sw-footer-about">Discord @mikikraw</p><nav class="sw-footer-links"><a class="" href="index.html">Home</a><a class="" href="guide.html">Guide</a></nav><p class="sw-copy">© 2026 ReRDP Docs. All rights reserved.</p></div></footer>
-<script src="js/site.js" defer></script>
+        </div>
+        <div class="session-window win-two">
+          <div class="win-bar"><span class="win-dots"><i></i><i></i><i></i></span>Session 2</div>
+          <div class="win-desktop">
+            <div class="win-top"><span>Applications</span><span>Xfce</span></div>
+            <div class="win-label">rerdp2</div>
+            <div class="win-sub">Its own account and Cordial profile</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="stats-section" aria-label="Project statistics">
+    <div class="wrap stats-box">
+      <div class="stat"><strong id="downloads">Loading...</strong><span>Total downloads</span></div>
+      <div class="stat"><strong id="stars">Loading...</strong><span>GitHub stars</span></div>
+      <div class="stat"><strong id="forks">Loading...</strong><span>Forks</span></div>
+      <div class="stat"><strong id="version">Loading...</strong><span>Latest release</span></div>
+    </div>
+  </section>
+
+  <section class="section" id="features">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">What it does</p>
+        <h2>Real separate accounts, not just extra windows.</h2>
+        <p>Every session gets its own Linux user, its own desktop and its own copy of your macro setup.</p>
+      </div>
+      <div class="features-grid">
+        <article class="feature">
+          <span class="num">01</span>
+          <h3>One Linux user per session</h3>
+          <p>Each session has its own username, password and home folder. Files, Flatpak data and Cordial profiles do not mix with your main desktop or other sessions.</p>
+        </article>
+        <article class="feature">
+          <span class="num">02</span>
+          <h3>Its own desktop window</h3>
+          <p>Run MATE or Xfce in a separate TigerVNC window. The connection stays local through a Unix socket, so no VNC port is opened.</p>
+        </article>
+        <article class="feature">
+          <span class="num">03</span>
+          <h3>Cordial and Revolution Macro ready</h3>
+          <p>Install Cordial as a Flatpak and run it once to create your profile. ReRDP imports it, lets you pick a profile per session, and can start Cordial and Revolution Macro automatically.</p>
+        </article>
+        <article class="feature">
+          <span class="num">04</span>
+          <h3>Per-session FPS cap</h3>
+          <p>Set Cordial to its default limit or cap it at 60, 90, 120, 144, 160, 165, 180, 200, 240, 360 or 480 FPS. Applies from the next launch.</p>
+        </article>
+        <article class="feature">
+          <span class="num">05</span>
+          <h3>Cordial profiles in one place</h3>
+          <p>Create a profile, sign in to Roblox, pick it for a session, or delete it from ReRDP. A profile in use stays locked until the session releases it.</p>
+        </article>
+        <article class="feature">
+          <span class="num">06</span>
+          <h3>The small useful parts</h3>
+          <p>Graphics selection per session, built-in themes, session previews, auto-restart after a crash, and an optional Discord webhook for usage and error reports.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="how">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">How it works</p>
+        <h2>From install to macro in three steps.</h2>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <span class="num">STEP 01</span>
+          <h3>Create a session</h3>
+          <p>Give it a name and password, then pick MATE or Xfce. ReRDP creates a separate local Linux account for it.</p>
+        </article>
+        <article class="step">
+          <span class="num">STEP 02</span>
+          <h3>Set up the session</h3>
+          <p>Choose a Cordial profile, optional FPS cap, autostart apps and the right graphics device for your GPU.</p>
+        </article>
+        <article class="step">
+          <span class="num">STEP 03</span>
+          <h3>Start and sign in</h3>
+          <p>Open the session window, sign in to Roblox inside Cordial, and run Revolution Macro like you normally would.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="install">
+    <div class="wrap install-grid">
+      <div>
+        <p class="eyebrow">Install</p>
+        <h2>Short install. The installer checks the rest.</h2>
+        <p>Download release 1.2.0, extract it, and run the installer from that folder.</p>
+        <div class="code">
+          <div class="code-bar">Terminal</div>
+          <pre><code><span class="prompt">$</span> tar -xf ReRDP-Release-1.2.0.tar.gz
+<span class="prompt">$</span> cd ReRDP-Release-1.2.0
+<span class="prompt">$</span> sudo ./install.sh</code></pre>
+        </div>
+        <p class="muted">The installer lists what is missing and asks before installing system packages. Fedora is recommended. Arch and Debian-based systems, including Ubuntu, are supported too.</p>
+        <p><a class="text-link" href="guide.html">Read the full guide with session setup, updating and troubleshooting &rarr;</a></p>
+      </div>
+      <aside class="req-card">
+        <h3>Before you start</h3>
+        <ul class="ticks">
+          <li>Fedora, Arch, Debian or Ubuntu</li>
+          <li>GTK 4 and libadwaita 1.5 or newer</li>
+          <li>TigerVNC with Xvnc and a VNC viewer</li>
+          <li>MATE or Xfce for the session desktop</li>
+          <li>Cordial and Revolution Macro installed as Flatpaks</li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <section class="section" id="good-to-know">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Good to know</p>
+        <h2>What ReRDP is and what it is not.</h2>
+      </div>
+      <div class="notes-grid">
+        <div class="note-item">
+          <h3>Not a virtual machine</h3>
+          <p>Sessions share your Linux kernel and hardware. A program with root or device-level access can still reach outside the session, so only run software you trust.</p>
+        </div>
+        <div class="note-item">
+          <h3>Roblox rules still apply</h3>
+          <p>Roblox may limit or ban accounts that use multiple instances, third-party clients or automation. Use ReRDP at your own risk.</p>
+        </div>
+        <div class="note-item">
+          <h3>Mouse capture can vary</h3>
+          <p>TigerVNC does not provide raw relative mouse capture for every game. Some games may still have odd mouse movement inside a session.</p>
+        </div>
+        <div class="note-item">
+          <h3>Sober is for one session</h3>
+          <p>You can select Sober as the Roblox client in a session, but it runs untouched and is meant for single-instance setups. Use Cordial for multiple accounts.</p>
+        </div>
+        <div class="note-item">
+          <h3>Logs are saved by default</h3>
+          <p>Session logs are written to <code>/var/log/rerdp</code>. Anonymous log sending only starts if you allow it on first launch, and you can turn it off later in Settings, Other.</p>
+        </div>
+        <div class="note-item">
+          <h3>Updates keep your data</h3>
+          <p>Updating ReRDP keeps your sessions, accounts and settings. The in-app updater can install a release archive from Settings, Updates.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="support">
+    <div class="wrap support">
+      <a href="https://patreon.com/mikikraw"><img src="assets/rdpclientforlinux-preview.webp" alt="Mountain wallpaper with a cat picture, used as the ReRDP support image" width="1200" height="630" loading="lazy" decoding="async"></a>
+      <div>
+        <p class="eyebrow">Support</p>
+        <h2>ReRDP is free to use.</h2>
+        <p>If it helps your setup, you can support development on Patreon. Bug reports and ideas are welcome on GitHub issues or on Discord at @mikikraw.</p>
+        <div class="actions">
+          <a class="btn" href="https://patreon.com/mikikraw">Patreon</a>
+          <a class="btn" href="https://github.com/mikikraw/ReRDP/issues">Report an issue</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">FAQ</p>
+        <h2>Quick answers.</h2>
+      </div>
+      <details open>
+        <summary>Can I use Sober instead of Cordial?</summary>
+        <p>You can pick Sober as the Roblox client in a session, but Sober is started untouched and is only meant for a single session. Multiple Roblox accounts at the same time need Cordial and separate Cordial profiles.</p>
+      </details>
+      <details>
+        <summary>My session crashes when I start Cordial.</summary>
+        <p>Set Graphics in the session settings to NVIDIA or AMD for your GPU. The wrong option can crash the session. You can also use Check this session under session settings for a setup check.</p>
+      </details>
+      <details>
+        <summary>Does ReRDP work on my Linux distro?</summary>
+        <p>Fedora is the main tested distro. The installer also supports Arch and Debian-based systems, including Ubuntu. It needs GTK 4, libadwaita 1.5 or newer, TigerVNC and MATE or Xfce.</p>
+      </details>
+      <details>
+        <summary>Where can I report bugs or ideas?</summary>
+        <p>Open an issue at github.com/mikikraw/ReRDP/issues or send a private message on Discord to @mikikraw.</p>
+      </details>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="brand" href="index.html"><img src="assets/rerdp-logo.svg" alt="" width="28" height="28"><span>ReRDP</span></a>
+        <p style="margin-top:8px">Separate Linux desktops by mikikraw.</p>
+      </div>
+      <nav class="footer-links" aria-label="Footer">
+        <a href="index.html">Home</a>
+        <a href="guide.html">Guide</a>
+        <a href="https://github.com/mikikraw/ReRDP">Source</a>
+        <a href="https://github.com/mikikraw/ReRDP/releases">Releases</a>
+        <a href="https://patreon.com/mikikraw">Patreon</a>
+      </nav>
+    </div>
+    <p class="footer-copy">ReRDP is free software under the PolyForm Noncommercial License 1.0.0. Not affiliated with Roblox Corporation.</p>
+  </div>
+</footer>
+
+<script src="js/stats.js" defer></script>
 </body>
 </html>
