@@ -82,15 +82,15 @@
         <h2>Install ReRDP</h2>
         <div class="guide-step">
           <h3><span class="n">01</span>Download the release</h3>
-          <p>Get <code>ReRDP-Release-1.2.0.tar.gz</code> from the <a href="https://github.com/mikikraw/ReRDP/releases">GitHub releases page</a> or the download button on the home page.</p>
+          <p>Get <code data-release-archive>ReRDP-Release-1.2.0.tar.gz</code> from the <a href="https://github.com/mikikraw/ReRDP/releases">GitHub releases page</a> or the download button on the home page.</p>
         </div>
         <div class="guide-step">
           <h3><span class="n">02</span>Extract it and run the installer</h3>
           <p>Open a terminal in the folder where you saved the archive and run:</p>
           <div class="code">
             <div class="code-bar">Terminal</div>
-            <pre><code><span class="prompt">$</span> tar -xf ReRDP-Release-1.2.0.tar.gz
-<span class="prompt">$</span> cd ReRDP-Release-1.2.0
+            <pre><code><span class="prompt">$</span> tar -xf <span data-release-archive>ReRDP-Release-1.2.0.tar.gz</span>
+<span class="prompt">$</span> cd <span data-release-folder>ReRDP-Release-1.2.0</span>
 <span class="prompt">$</span> sudo ./install.sh</code></pre>
           </div>
           <p>The installer asks for administrator rights, checks your system, shows any missing packages and asks before installing them. Follow the prompts on screen.</p>
@@ -134,7 +134,7 @@
         </div>
         <div class="guide-step">
           <h3><span class="n">02</span>FPS limit</h3>
-          <p>The <strong>FPS limit</strong> row caps Cordial above the chosen frame rate. Options are Cordial default, 60, 90, 120, 144, 160, 165, 180, 200, 240, 360 and 480 FPS. 60 is the lowest cap. It applies from the next launch.</p>
+          <p>The <strong>FPS limit</strong> row caps Cordial above the chosen frame rate. Pick Cordial default, a preset from 60 to 480 FPS, or <strong>Custom...</strong> and enter any value from 1 to 1000 FPS. It applies from the next launch.</p>
         </div>
         <div class="guide-step">
           <h3><span class="n">03</span>Start automatically with the session</h3>
@@ -150,7 +150,7 @@
         </div>
         <div class="guide-step">
           <h3><span class="n">06</span>Problems and session check</h3>
-          <p>Under <strong>Problems</strong>, click <strong>Check this session</strong> to look for known setup, Cordial, Revo and launch problems. The check shows a short fix for anything it finds.</p>
+          <p>Press the <strong>Check</strong> button on the session card or <strong>Check session</strong> at the top of session settings. It looks for known setup, Cordial, Revo, graphics and launch problems, including software rendering that makes Sober slow, and shows a short fix for anything it finds.</p>
         </div>
       </section>
 
@@ -198,6 +198,8 @@
         <ul>
           <li><strong>Where logs are:</strong> <code>/var/log/rerdp</code>. ReRDP writes session, viewer, startup app and diagnostic logs there. Save logs is on by default.</li>
           <li><strong>Copy logs for a bug report:</strong> open <strong>Settings, Other</strong> and use <strong>Copy logs</strong>. You can also open the log folder from the same screen.</li>
+          <li><strong>Your log name:</strong> ReRDP shows a fixed random name such as FurnaceCowSeptember in Settings, Other. It comes from this computer, stays the same after restarts or reinstall, and lets the developer group your sessions as Session 1, Session 2 and so on.</li>
+          <li><strong>Contact me:</strong> open <strong>Settings, Contact me</strong>. You can DM @mikikraw on Discord or send a bug report, update idea or other message from the form. You can include latest logs, up to 3 safe files (PNG, JPG, WebP, GIF, TXT, LOG, JSON, max 2 MB each), your log name (default on), or choose Anonymous. Anonymous hides your Discord username and sends no personal info, but you will not get a reply.</li>
           <li><strong>Anonymous diagnostics:</strong> off until you allow it on first launch. When enabled, each running session uploads the last 200 KB of its logs every 10 minutes and an error report when something fails. It also sends a random install ID so the developer can count users and active use by hour.</li>
           <li><strong>What is scrubbed from logs:</strong> session user names, host name, home paths, cookies, authorization headers, tokens, passwords, emails, UUIDs, IPv4 addresses, long hex hashes and 17 to 20 digit IDs.</li>
           <li><strong>Offline:</strong> nothing is uploaded while your PC is offline. Periodic logs try again at the next 10 minute tick once a session is running. Error reports stay queued and retry while ReRDP is open.</li>
@@ -209,11 +211,15 @@
         <h2>Troubleshooting</h2>
         <details open>
           <summary>My session crashes when Cordial starts</summary>
-          <p>Open the session settings and check <strong>Graphics</strong>. Try a specific GPU if one is listed, or Software (stable). Also run <strong>Check this session</strong> under Problems. The wrong graphics option is the most common cause of a crash at Cordial launch.</p>
+          <p>Open the session settings and check <strong>Session graphics</strong>. Try a specific GPU if one is listed, or Automatic. Also press the <strong>Check</strong> button on the session card or <strong>Check session</strong> at the top of session settings. The wrong graphics option is the most common cause of a crash at Cordial launch.</p>
         </details>
         <details>
           <summary>Revolution Macro does not open or is not detected</summary>
-          <p>Install Revolution Macro as a Flatpak for your normal Linux user, not only for root. In the session settings, turn on <strong>Start Revolution Macro</strong> and give it a delay of 10 to 45 seconds. You can also start <strong>ReRDP Revolution Macro</strong> from inside the session desktop. Check the session activity in session settings if Revo still fails.</p>
+          <p>Install Revolution Macro as a Flatpak for your normal Linux user, not only for root. In the session settings, turn on <strong>Start Revolution Macro</strong> and give it a delay of 10 to 45 seconds. You can also start <strong>ReRDP Revolution Macro</strong> from inside the session desktop. ReRDP finds Revolution Macro by name, so it keeps working when Revo updates its Flatpak version or ID. Check the session activity in session settings if Revo still fails.</p>
+        </details>
+        <details>
+          <summary>Sober runs at very low FPS</summary>
+          <p>Open the session settings and check <strong>Session graphics</strong>. If Graphics is set to Software (stable), Sober can fall back to software rendering. Set Graphics to Automatic or a real GPU, set <strong>Games use</strong> to Recommended, then restart the session. Press <strong>Check</strong> on the session card to see whether ReRDP finds the software graphics setting.</p>
         </details>
         <details>
           <summary>Can I use Sober instead of Cordial?</summary>
@@ -270,5 +276,6 @@
     <p class="footer-copy">ReRDP is free software under the PolyForm Noncommercial License 1.0.0. Not affiliated with Roblox Corporation.</p>
   </div>
 </footer>
+<script src="js/release.js" defer></script>
 </body>
 </html>

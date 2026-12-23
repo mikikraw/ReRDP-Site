@@ -39,7 +39,7 @@
         <h1>Separate desktops.<br><span>One computer.</span></h1>
         <p class="lead">ReRDP opens extra Linux desktops in their own windows. Each session has its own user account, home folder and Cordial profile, so your Roblox accounts stay apart while you run your macros.</p>
         <div class="actions">
-          <a class="btn btn-primary" href="https://github.com/mikikraw/ReRDP/releases/download/V1.2/ReRDP-Release-1.2.0.tar.gz">Download 1.2.0</a>
+          <a class="btn btn-primary" data-release-download href="https://github.com/mikikraw/ReRDP/releases/download/V1.2/ReRDP-Release-1.2.0.tar.gz">Download <span data-release-version>1.2.0</span></a>
           <a class="btn" href="guide.html">Install guide</a>
         </div>
         <p class="fineprint">Free to use. Source code on GitHub. Not a virtual machine.</p>
@@ -101,7 +101,7 @@
         <article class="feature">
           <span class="num">04</span>
           <h3>Per-session FPS cap</h3>
-          <p>Set Cordial to its default limit or cap it at 60, 90, 120, 144, 160, 165, 180, 200, 240, 360 or 480 FPS. Applies from the next launch.</p>
+          <p>Set Cordial to its default limit, pick a preset from 60 to 480 FPS, or enter any custom limit from 1 to 1000 FPS. Applies from the next launch.</p>
         </article>
         <article class="feature">
           <span class="num">05</span>
@@ -148,11 +148,11 @@
       <div>
         <p class="eyebrow">Install</p>
         <h2>Short install. The installer checks the rest.</h2>
-        <p>Download release 1.2.0, extract it, and run the installer from that folder.</p>
+        <p>Download release <span data-release-version>1.2.0</span>, extract it, and run the installer from that folder.</p>
         <div class="code">
           <div class="code-bar">Terminal</div>
-          <pre><code><span class="prompt">$</span> tar -xf ReRDP-Release-1.2.0.tar.gz
-<span class="prompt">$</span> cd ReRDP-Release-1.2.0
+          <pre><code><span class="prompt">$</span> tar -xf <span data-release-archive>ReRDP-Release-1.2.0.tar.gz</span>
+<span class="prompt">$</span> cd <span data-release-folder>ReRDP-Release-1.2.0</span>
 <span class="prompt">$</span> sudo ./install.sh</code></pre>
         </div>
         <p class="muted">The installer lists what is missing and asks before installing system packages. Fedora is recommended. Arch and Debian-based systems, including Ubuntu, are supported too.</p>
@@ -196,7 +196,7 @@
         </div>
         <div class="note-item">
           <h3>Logs are saved by default</h3>
-          <p>Session logs are written to <code>/var/log/rerdp</code>. Anonymous log sending only starts if you allow it on first launch, and you can turn it off later in Settings, Other.</p>
+          <p>Session logs are written to <code>/var/log/rerdp</code>. Anonymous log sending only starts if you allow it on first launch, and you can turn it off later in Settings, Other. Your fixed log name is shown there too, and Settings, Contact me has a form for bug reports and ideas.</p>
         </div>
         <div class="note-item">
           <h3>Updates keep your data</h3>
@@ -233,7 +233,7 @@
       </details>
       <details>
         <summary>My session crashes when I start Cordial.</summary>
-        <p>Set Graphics in the session settings to NVIDIA or AMD for your GPU. The wrong option can crash the session. You can also use Check this session under session settings for a setup check.</p>
+        <p>Set Graphics in the session settings to a real GPU or Automatic for your GPU. The wrong option can crash the session. Use the visible Check button on the session card or Check session at the top of session settings for a setup check.</p>
       </details>
       <details>
         <summary>Does ReRDP work on my Linux distro?</summary>
@@ -267,5 +267,6 @@
 </footer>
 
 <script src="js/stats.js" defer></script>
+<script src="js/release.js" defer></script>
 </body>
 </html>
