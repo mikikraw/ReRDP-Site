@@ -2,7 +2,9 @@
 (async function () {
   const repo = "mikikraw/ReRDP";
   const request = async (url) => {
-    const response = await fetch(url, { signal: AbortSignal.timeout(12000) });
+    const response = await fetch(url + (url.includes("?") ? "&" : "?") + "t=" + Date.now(), {
+      cache: "no-store", signal: AbortSignal.timeout(12000)
+    });
     if (!response.ok) throw new Error(`GitHub returned ${response.status}`);
     return response.json();
   };
