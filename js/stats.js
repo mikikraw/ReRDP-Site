@@ -11,6 +11,7 @@
     if (!response.ok) throw new Error(`GitHub returned ${response.status}`);
     return response.json();
   };
+  const update = async () => {
   let cached = false;
   // Keep the existing cached counter service to avoid GitHub's per-visitor limits.
   try {
@@ -66,5 +67,10 @@
     set("active", active.active_last_hour.toLocaleString());
   } catch {
     set("active", "Unavailable");
+  }
+  };
+  await update();
+  if (typeof setInterval === "function") {
+    setInterval(() => { if (!document.hidden) update(); }, 60000);
   }
 })();
